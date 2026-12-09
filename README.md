@@ -1,7 +1,7 @@
 # Exno.7-Develop a prompt-based application tailored to their personal needs, fostering creativity and practical problem-solving skills while leveraging the capabilities of large language models.
 
-# Date:
-# Register no.
+# Date: 09.12.2026
+# Register no.212225040460
 # Aim: To develop a prompt-based application using ChatGPT - To demonstrate how to create a prompt-based application to organize daily tasks, showing the progression from simple to more advanced prompt designs and their corresponding outputs.
 
 #AI Tools Required: 
@@ -30,6 +30,127 @@ o Notify user of overlapping appointments or free time slots.
 o Suggest daily wellness advice (hydration, exercise, screen-time breaks).
 o Adapt suggestions based on past user preferences and responses.
 
+EXPECTED OUTPUT:
+
+Personal Productivity Assistant Features:
+
+1. Daily Task Manager:
+   - Creates daily to-do lists.
+   - Organizes tasks based on priority.
+   - Tracks completed and pending tasks.
+   - Suggests deadlines for important activities.
+   - Generates daily and weekly progress reports.
+
+2. Smart Scheduler:
+   - Creates personalized daily timetables.
+   - Plans study hours and free time.
+   - Identifies overlapping activities.
+   - Suggests available time slots.
+   - Provides reminders for upcoming events.
+
+3. AI Study Planner:
+   - Creates subject-wise study schedules.
+   - Generates examination revision plans.
+   - Explains difficult topics.
+   - Creates practice questions and quizzes.
+   - Tracks academic progress.
+
+4. Wellness Tips Generator:
+   - Suggests healthy daily habits.
+   - Provides hydration reminders.
+   - Recommends regular breaks.
+   - Suggests simple physical activities.
+   - Helps maintain a balanced routine.
+
+5. Goal Tracking System:
+   - Helps set short-term and long-term goals.
+   - Divides goals into smaller tasks.
+   - Tracks daily achievements.
+   - Monitors weekly progress.
+   - Provides motivational suggestions.
+
+6. Personal Finance Organizer:
+   - Records daily expenses.
+   - Categorizes expenses.
+   - Creates monthly budgets.
+   - Tracks savings goals.
+   - Generates expense summaries.
+
+7. Smart Reminder System:
+   - Reminds users about assignment deadlines.
+   - Organizes examination dates.
+   - Tracks important college events.
+   - Creates reminders for daily activities.
+   - Helps avoid missing important tasks.
+
+8. General Query Assistant:
+   - Answers general questions.
+   - Provides technical information.
+   - Helps with programming doubts.
+   - Suggests creative ideas.
+   - Supports everyday problem-solving.
+
+SAMPLE OUTPUT (Example Response by LLM):
+
+User Input:
+"Create a daily productivity plan for a second-year engineering student. Include college activities, programming practice, assignment completion, revision and relaxation."
+
+ChatGPT Output:
+
+MY PERSONAL DAILY PRODUCTIVITY PLAN
+
+Daily Schedule:
+
+6:00 AM  - Wake up and morning routine.
+7:00 AM  - Get ready for college.
+8:00 AM  - Travel to college.
+9:00 AM  - Attend college classes.
+1:00 PM  - Lunch break.
+4:00 PM  - Return from college.
+5:00 PM  - Python programming practice.
+6:00 PM  - Complete college assignments.
+7:00 PM  - Revise classroom lessons.
+8:00 PM  - Dinner.
+8:30 PM  - Practice English communication.
+9:00 PM  - Prepare for the next day.
+10:00 PM - Sleep.
+
+DAILY GOALS:
+
+1. Complete one programming exercise.
+2. Revise two important topics.
+3. Finish pending assignments.
+4. Practice English communication.
+5. Prepare tomorrow's task list.
+
+STUDY PROGRESS TRACKER:
+
+1. Python Practice - Completed.
+2. Assignment - Completed.
+3. Lesson Revision - Pending.
+4. English Practice - Completed.
+5. Daily Preparation - Pending.
+
+PERSONALIZED WELLNESS TIPS:
+
+1. Drink enough water.
+2. Take short breaks during study.
+3. Maintain a regular sleep schedule.
+4. Avoid excessive screen time.
+5. Follow a balanced daily routine.
+
+WEEKLY PRODUCTIVITY REPORT:
+
+Total Tasks Planned: 25
+Tasks Completed: 20
+Tasks Pending: 5
+Completion Percentage: 80%
+
+OVERALL FEEDBACK:
+
+Good progress! Continue following the daily schedule, improve programming skills and complete pending tasks on time.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4e027d0a-b323-431f-8257-8d3d6942e85b" />
 
 
 # Result: 
