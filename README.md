@@ -151,6 +151,24 @@ Tasks Completed: 20
 Tasks Pending: 5
 Completion Percentage: 80%
 
+## Career Development
+| **S.No** | **Career Tips** |
+|---|---|
+| 1 | Improve programming skills |
+| 2 | Build a strong resume |
+| 3 | Attend technical workshops |
+| 4 | Practice interview questions |
+| 5 | Develop communication skills |
+
+## Study planner
+| **S.No** | **Study Activities** |
+|---|---|
+| 1 | Prepare daily study schedules |
+| 2 | Revise important topics |
+| 3 | Practice coding exercises |
+| 4 | Complete assignments |
+| 5 | Take online quizzes |
+
 ## OVERALL FEEDBACK:
 
 Good progress! Continue following the daily schedule, improve programming skills and complete pending tasks on time.
