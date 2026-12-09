@@ -30,7 +30,7 @@ o Notify user of overlapping appointments or free time slots.
 o Suggest daily wellness advice (hydration, exercise, screen-time breaks).
 o Adapt suggestions based on past user preferences and responses.
 
-EXPECTED OUTPUT:
+## EXPECTED OUTPUT:
 
 Personal Productivity Assistant Features:
 
@@ -92,30 +92,35 @@ Personal Productivity Assistant Features:
 
 SAMPLE OUTPUT (Example Response by LLM):
 
-User Input:
+## User Input:
 "Create a daily productivity plan for a second-year engineering student. Include college activities, programming practice, assignment completion, revision and relaxation."
 
 ChatGPT Output:
 
-MY PERSONAL DAILY PRODUCTIVITY PLAN
+## MY PERSONAL DAILY PRODUCTIVITY PLAN
 
-Daily Schedule:
+| Time | Activity |
+|---|---|
+| 6:00 AM | Wake up and morning routine |
+| 7:00 AM | Get ready for college |
+| 9:00 AM | Attend college classes |
+| 1:00 PM | Lunch break |
+| 5:00 PM | Python practice |
+| 7:00 PM | Revise lessons |
+| 9:00 PM | Plan for tomorrow |
 
-6:00 AM  - Wake up and morning routine.
-7:00 AM  - Get ready for college.
-8:00 AM  - Travel to college.
-9:00 AM  - Attend college classes.
-1:00 PM  - Lunch break.
-4:00 PM  - Return from college.
-5:00 PM  - Python programming practice.
-6:00 PM  - Complete college assignments.
-7:00 PM  - Revise classroom lessons.
-8:00 PM  - Dinner.
-8:30 PM  - Practice English communication.
-9:00 PM  - Prepare for the next day.
-10:00 PM - Sleep.
+## Wellness tips:
 
-DAILY GOALS:
+| S.No | Wellness Tips |
+|---|---|
+| 1 | Drink enough water |
+| 2 | Take short breaks every hour |
+| 3 | Get 7–8 hours of sleep |
+| 4 | Avoid excessive screen time |
+| 5 | Follow healthy food habits |
+
+
+## DAILY GOALS:
 
 1. Complete one programming exercise.
 2. Revise two important topics.
@@ -123,7 +128,7 @@ DAILY GOALS:
 4. Practice English communication.
 5. Prepare tomorrow's task list.
 
-STUDY PROGRESS TRACKER:
+## STUDY PROGRESS TRACKER:
 
 1. Python Practice - Completed.
 2. Assignment - Completed.
@@ -131,7 +136,7 @@ STUDY PROGRESS TRACKER:
 4. English Practice - Completed.
 5. Daily Preparation - Pending.
 
-PERSONALIZED WELLNESS TIPS:
+## PERSONALIZED WELLNESS TIPS:
 
 1. Drink enough water.
 2. Take short breaks during study.
@@ -139,14 +144,14 @@ PERSONALIZED WELLNESS TIPS:
 4. Avoid excessive screen time.
 5. Follow a balanced daily routine.
 
-WEEKLY PRODUCTIVITY REPORT:
+## WEEKLY PRODUCTIVITY REPORT:
 
 Total Tasks Planned: 25
 Tasks Completed: 20
 Tasks Pending: 5
 Completion Percentage: 80%
 
-OVERALL FEEDBACK:
+## OVERALL FEEDBACK:
 
 Good progress! Continue following the daily schedule, improve programming skills and complete pending tasks on time.
 
